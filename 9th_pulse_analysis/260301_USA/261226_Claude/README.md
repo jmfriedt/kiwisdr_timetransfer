@@ -60,8 +60,7 @@ Arrival times include emission delay and propagation time. An offset of 29.85 ms
 
 - **Transmitter sites are not identified.** The messages give only the station's role. "Utah" comes from the recording's description and was not checked.
 - **No almanac or differential correction messages** appeared in this recording. A longer recording may show whether they are sent.
-- **The message format comes from a 2006 engineering paper.** It fits this recording, but newer specifications may differ for other message types.
-- **The simulated sensitivity threshold** (about 11 dB pulse E/N0) used synthetic pulses in white noise. It was not measured on this recording.
+- **The message format comes from [1].** It fits this recording, but newer specifications may differ for other message types.
 
 ## Reproducing the result
 
@@ -72,9 +71,7 @@ python eloran_9th_pulse_decode.py 20260301T135904Z_100000_utah_iq.wav
 
 The script writes `messages.txt` and `ninth_pulse_symbols.csv`.
 
-## Source
-
-K. Dykstra and B. Peterson, [*The Loran Data Channel: Progress to Date and Future Plans*](https://loran.org/proceedings/Meeting2006/Session%204%20-%20Loran%20for%20Harbor%20Entrance%20&%20Approach/s4n5_text.pdf), 2006.
+[1] K. Dykstra and B. Peterson, [*The Loran Data Channel: Progress to Date and Future Plans*](https://loran.org/proceedings/Meeting2006/Session%204%20-%20Loran%20for%20Harbor%20Entrance%20&%20Approach/s4n5_text.pdf), 2006.
 
 ## Question: how can 50.625 us blocks be identified when sampling at only 12 kS/s=83.3 us period, so 3 samples in the 4 possible blocks from 0 to 200 us
 
