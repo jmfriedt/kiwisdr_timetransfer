@@ -9,6 +9,8 @@
 5. **All 219 complete messages decoded** (73 per station). Apart from missing or doubtful symbols treated as erasures, only 2 symbol errors needed correcting.
 6. **All decoded messages are time messages.** None contains a transmitter or reference-station coordinate.
 
+<img src="Utah_ninth_pulse_clusters.png">
+
 ## Signal measurements
 
 | Item | Value |
