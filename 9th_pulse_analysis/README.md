@@ -1,5 +1,7 @@
 # 9th pulse position coding
 
+**See https://github.com/jmfriedt/kiwisdr_timetransfer/tree/main/9th_pulse_analysis/260301_USA/261226_Claude for the chatbot generated solution**
+
 According to SAE9990/2 (see below), the 9th pulse starts 1000 us after the 8th
 pulse and is positioned 0 to 160 us to encode the 32 possible bit values.
 
