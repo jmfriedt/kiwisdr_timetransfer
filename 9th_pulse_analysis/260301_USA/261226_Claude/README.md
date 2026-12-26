@@ -4,7 +4,7 @@
 
 1. **12 ksample/s complex IQ is sufficient** to decode the ninth pulse, given adequate signal-to-noise ratio.
 2. **Aliasing is not a problem.** The spectrum falls off sharply beyond ±5 kHz. The phase turns 36° per microsecond of delay, so it wraps several times over the symbol range. The envelope delay resolves this.
-3. **The GRI is 59.900 ms (5990),**.
+3. **The GRI is 59.900 ms (5990)**.
 4. **Three stations send ninth-pulse data:** Master, X and Y.
 5. **All 219 complete messages decoded** (73 per station). Apart from missing or doubtful symbols treated as erasures, only 2 symbol errors needed correcting.
 6. **All decoded messages are time messages.** None contains a transmitter or reference-station coordinate.
