@@ -24,7 +24,7 @@
 | X | 17.25 ms | 13.17 ms |
 | Y | 33.98 ms | 29.90 ms |
 
-Arrival times include emission delay and propagation time. An offset of 29.85 ms quoted earlier for Y was wrong; 29.90 ms is correct.
+Arrival times include emission delay and propagation time.
 
 ## Modulation
 
