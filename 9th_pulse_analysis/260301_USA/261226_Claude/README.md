@@ -124,3 +124,17 @@ X       |39.452, −118.623|Fallon, NV|21 km|14 km  |
 Y       |48.972, −109.281|Havre, MT|57 km|235 km  |
 
 with the latter constrained by poor geometry and receiver distribution.
+
+## Phase correction
+
+In december 2026, a recording indicates that differential phase correction messages are broadcast:
+the decoder writes to <name>_corrections.csv. Each row gives the UTC epoch, transmitter, reference 
+station, correction number, value in ns and quality fields.
+
+On the Nebraska recording, all for reference station 141:
+Correction|	Receptions|	Value|
+----------|---------------|----------|
+1|	 5|	−50 to −48 ns|
+2|	 5|	+26 ns|
+3|	 7|	+158 to +162 ns|
+4|	 7|	do not use|

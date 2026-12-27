@@ -5,7 +5,8 @@ Version 2: finds weak stations by folding over the GRI and demodulates every GRI
     pip install numpy scipy reedsolo
     python eloran_9th_pulse_decode.py 20260301T135904Z_100000_utah_iq.wav
 
-Writes <name>_symbols.csv, <name>_messages.csv and <name>_messages.txt (--prefix).
+Writes <name>_symbols.csv, <name>_messages.csv and <name>_messages.txt (--prefix),
+plus <name>_corrections.csv when differential phase corrections are received.
 The whole file is upsampled in memory: allow about 2 GB for a 2-minute recording.
 """
 import argparse
@@ -215,6 +216,98 @@ def describe(bits, T):
     return mec, station, utc, leap, seconds, warn
 
 
+QUALITY = ['< 15 ns', '15-40 ns', '40-200 ns', '> 200 ns']          # ranges partly inferred
+AGE = ['< 6 min', '6-20 min', '20-60 min', '1-2 h', '3-6 h', '6-12 h', '12-24 h', '> 24 h']
+
+
+def parse_correction(bits):
+    """Type 0000, differential phase correction (Dykstra and Peterson, 2006). None if other type."""
+    if bits[:4] != '0000':
+        return None
+
+    def ns(field):                  # 11-bit two's complement, 2 ns steps; -1024 = do not use
+        v = int(field, 2)
+        v -= 2048 if v >= 1024 else 0
+        return None if v == -1024 else 2 * v
+
+    number = int(bits[14:17], 2)
+    first = 2 * number + 1 if number < 6 else None                    # codes 6 and 7 unused
+    return {'reference_station': int(bits[4:14], 2),
+            'corrections': [(first, ns(bits[23:34])),
+                            (first + 1 if first else None, ns(bits[34:45]))],
+            'skywave_warning': int(bits[17]),
+            'time_base_quality': QUALITY[int(bits[18:20], 2)],
+            'age': AGE[int(bits[20:23], 2)]}
+
+
+def phase_correction(bits):
+    """One-line readable form of a type 0000 message."""
+    c = parse_correction(bits)
+    if c is None:
+        return None
+    values = ', '.join(f'#{n}: ' + ('do not use' if v is None else f'{v:+d} ns')
+                       for n, v in c['corrections'])
+    return (f"phase correction: reference station {c['reference_station']}; {values}; "
+            f"skywave warning {'ON' if c['skywave_warning'] else 'off'}; "
+            f"time base {c['time_base_quality']}; age {c['age']}")
+
+
+def write_corrections(prefix, others, anchors, T):
+    """others: (station number, frame GRI index, bits, errors, erasures)."""
+    rows = []
+    for num, frame, bits, nerr, ners in others:
+        c = parse_correction(bits)
+        if c is None or num not in anchors:
+            continue
+        frame0, count0, station, leap = anchors[num]           # from a time message
+        count = count0 + round((frame - frame0) / 24)
+        utc = dt.datetime(1958, 1, 1) + dt.timedelta(seconds=24 * T * count - leap)
+        for n, v in c['corrections']:
+            rows.append([utc.isoformat() + 'Z', count, station, c['reference_station'], n,
+                         '' if v is None else v, int(v is not None), c['skywave_warning'],
+                         c['time_base_quality'], c['age'], nerr, ners, bits])
+    if not rows:
+        return
+    rows.sort(key=lambda r: (r[1], r[2], r[4] or 0))
+    with open(prefix + '_corrections.csv', 'w', newline='') as f:
+        w = csv.writer(f)
+        w.writerow(['epoch_utc', 'epoch_count', 'transmitter', 'reference_station',
+                    'correction_number', 'value_ns', 'usable', 'skywave_warning',
+                    'time_base_quality', 'age', 'errors_corrected', 'erasures', 'bits_45'])
+        w.writerows(rows)
+    print('\nPhase correction summary (reference station, correction number):')
+    for key in sorted({(r[3], r[4] or 0) for r in rows}):
+        sel = [r for r in rows if (r[3], r[4] or 0) == key]
+        vals = [r[5] for r in sel if r[6]]
+        text = (f'{min(vals):+d} to {max(vals):+d} ns, median {np.median(vals):+.0f} ns'
+                if vals else 'do not use')
+        print(f'  station {key[0]}, #{key[1]}: {len(sel)} receptions, {text}')
+
+
+def encode(data):
+    """9 data symbols -> the 24 symbols as transmitted (parity and coset added)."""
+    msg = [reverse5(v) for v in data] + [0] * 7
+    cw = list(RS.encode(bytearray(msg)))
+    return [(reverse5(v) + i) % 32 for i, v in enumerate(cw[:9] + cw[16:])]
+
+
+def check_partial_frames(sym, conf, messages):
+    """Predict the time messages cut off at either end and count matching symbols."""
+    if not messages or messages[0][1][:4] != '1111':
+        return
+    a0, bits0 = messages[0][0], messages[0][1]
+    for start in range(a0 % 24 - 24, len(sym), 24):
+        have = [i for i in range(24) if 0 <= start + i < len(sym) and conf[start + i] >= 0]
+        if not have or any(m[0] == start for m in messages):
+            continue
+        count = int(bits0[14:], 2) + (start - a0) // 24
+        bits = bits0[:14] + format(count, '031b')
+        expected = encode([int(bits[5 * i:5 * i + 5], 2) for i in range(9)])
+        same = sum(int(sym[start + i]) == expected[i] for i in have)
+        print(f'  incomplete frame, epoch {count}: {same} of {len(have)} received symbols '
+              f'match the predicted time message')
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('wav')
@@ -231,7 +324,7 @@ def main():
     n_gri = int(len(x) / fs / T)
     stations, gri = find_stations(sig, T, n_gri, max_stations=3)
 
-    symbol_rows, records = [], []
+    symbol_rows, records, others, anchors = [], [], [], {}
     gps_epoch = (dt.datetime(1980, 1, 6) - dt.datetime(1958, 1, 1)).total_seconds()
     for num, (role, flip, tau, strength) in enumerate(stations, 1):
         sym, conf, snr, quality = demodulate(sig, T, gri, role, flip, tau)
@@ -239,6 +332,7 @@ def main():
         total = len(sym) // 24
         print(f'station {num} ({role} phase code): offset {tau * 1e3:.4f} ms, fold strength {strength:.0f}, '
               f'median SNR {10 * np.log10(np.median(snr)):.1f} dB, {len(messages)} of about {total} messages')
+        check_partial_frames(sym, conf, messages)
         for n, s, c, q, z in zip(gri, sym, conf, snr, quality):
             if n * T + tau + 0.01 > t0 + len(x) / fs:
                 continue
@@ -246,9 +340,12 @@ def main():
         for a_, bits, nerr, ners in messages:
             info = describe(bits, T)
             if info is None:
-                print('  non-time message (check before trusting):', bits)
+                text = phase_correction(bits) or f'unknown type {bits[:4]}, raw bits {bits}'
+                print(f'  GRI {gri[a_]} ({nerr} errors, {ners} erasures): {text}')
+                others.append((num, int(gri[a_]), bits, nerr, ners))
                 continue
             mec, station, utc, leap, seconds, warn = info
+            anchors.setdefault(num, (int(gri[a_]), mec, station, leap))
             sow = (seconds - leap + GPS_MINUS_UTC - gps_epoch) % 604800
             arrival = (gri[a_] * T + tau - sow) * 1e3
             records.append((mec, bits[4:7], station, utc, leap, warn, nerr, ners, arrival, bits))
@@ -273,7 +370,13 @@ def main():
             f.write(f'  {st}: time message; {leap} leap seconds; {warn}; '
                     f'{nerr} errors corrected, {ners} erasures\n')
 
-    print(f'\n{len(records)} time messages')
+    if others:
+        with open(p + '_other_messages.txt', 'w') as f:
+            for num, frame, bits, nerr, ners in others:
+                text = phase_correction(bits) or f'unknown type {bits[:4]}, raw bits {bits}'
+                f.write(f'GRI {frame}, station {num}: {text}\n')
+    write_corrections(p, others, anchors, T)
+    print(f'\n{len(records)} time messages, {len(others)} other messages')
     for st in sorted({r[2] for r in records}):
         mine = [r for r in records if r[2] == st]
         arr = np.array([r[8] for r in mine])

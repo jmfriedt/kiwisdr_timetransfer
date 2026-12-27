@@ -1,0 +1,221 @@
+
+Sunday 27 December 2026, 07:44:17.392800 UTC (epoch number 1514363303)
+  Master: time message; 27 leap seconds; no leap second pending; 1 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 0 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:44:18.830400 UTC (epoch number 1514363304)
+  Master: time message; 27 leap seconds; no leap second pending; 2 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 0 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:44:20.268000 UTC (epoch number 1514363305)
+  Master: time message; 27 leap seconds; no leap second pending; 2 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 1 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:44:21.705600 UTC (epoch number 1514363306)
+  Master: time message; 27 leap seconds; no leap second pending; 5 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 0 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:44:23.143200 UTC (epoch number 1514363307)
+  Secondary X: time message; 27 leap seconds; no leap second pending; 1 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:44:24.580800 UTC (epoch number 1514363308)
+  Master: time message; 27 leap seconds; no leap second pending; 3 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 0 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:44:26.018400 UTC (epoch number 1514363309)
+  Master: time message; 27 leap seconds; no leap second pending; 5 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 0 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:44:27.456000 UTC (epoch number 1514363310)
+  Master: time message; 27 leap seconds; no leap second pending; 3 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 1 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:44:28.893600 UTC (epoch number 1514363311)
+  Master: time message; 27 leap seconds; no leap second pending; 5 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:44:30.331200 UTC (epoch number 1514363312)
+  Master: time message; 27 leap seconds; no leap second pending; 4 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 2 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:44:31.768800 UTC (epoch number 1514363313)
+  Master: time message; 27 leap seconds; no leap second pending; 4 errors corrected, 2 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 0 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:44:33.206400 UTC (epoch number 1514363314)
+  Master: time message; 27 leap seconds; no leap second pending; 2 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 0 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:44:34.644000 UTC (epoch number 1514363315)
+  Master: time message; 27 leap seconds; no leap second pending; 2 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 0 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:44:36.081600 UTC (epoch number 1514363316)
+  Master: time message; 27 leap seconds; no leap second pending; 2 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 0 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:44:37.519200 UTC (epoch number 1514363317)
+  Master: time message; 27 leap seconds; no leap second pending; 5 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 1 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:44:38.956800 UTC (epoch number 1514363318)
+  Secondary X: time message; 27 leap seconds; no leap second pending; 2 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:44:40.394400 UTC (epoch number 1514363319)
+  Master: time message; 27 leap seconds; no leap second pending; 5 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 0 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:44:41.832000 UTC (epoch number 1514363320)
+  Master: time message; 27 leap seconds; no leap second pending; 3 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 0 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:44:43.269600 UTC (epoch number 1514363321)
+  Master: time message; 27 leap seconds; no leap second pending; 5 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:44:44.707200 UTC (epoch number 1514363322)
+  Master: time message; 27 leap seconds; no leap second pending; 4 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 1 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:44:46.144800 UTC (epoch number 1514363323)
+  Master: time message; 27 leap seconds; no leap second pending; 4 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 0 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:44:47.582400 UTC (epoch number 1514363324)
+  Master: time message; 27 leap seconds; no leap second pending; 3 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 0 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:44:49.020000 UTC (epoch number 1514363325)
+  Master: time message; 27 leap seconds; no leap second pending; 3 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 1 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:44:50.457600 UTC (epoch number 1514363326)
+  Master: time message; 27 leap seconds; no leap second pending; 4 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 0 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:44:51.895200 UTC (epoch number 1514363327)
+  Master: time message; 27 leap seconds; no leap second pending; 4 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 2 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:44:53.332800 UTC (epoch number 1514363328)
+  Master: time message; 27 leap seconds; no leap second pending; 3 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 2 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:44:54.770400 UTC (epoch number 1514363329)
+  Secondary X: time message; 27 leap seconds; no leap second pending; 0 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:44:56.208000 UTC (epoch number 1514363330)
+  Master: time message; 27 leap seconds; no leap second pending; 5 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 0 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:44:57.645600 UTC (epoch number 1514363331)
+  Master: time message; 27 leap seconds; no leap second pending; 4 errors corrected, 2 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 1 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:45:00.520800 UTC (epoch number 1514363333)
+  Secondary X: time message; 27 leap seconds; no leap second pending; 1 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:45:01.958400 UTC (epoch number 1514363334)
+  Master: time message; 27 leap seconds; no leap second pending; 5 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 1 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:45:03.396000 UTC (epoch number 1514363335)
+  Master: time message; 27 leap seconds; no leap second pending; 4 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 2 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:45:04.833600 UTC (epoch number 1514363336)
+  Master: time message; 27 leap seconds; no leap second pending; 5 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 0 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:45:06.271200 UTC (epoch number 1514363337)
+  Secondary X: time message; 27 leap seconds; no leap second pending; 0 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:45:07.708800 UTC (epoch number 1514363338)
+  Master: time message; 27 leap seconds; no leap second pending; 3 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 0 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:45:09.146400 UTC (epoch number 1514363339)
+  Secondary X: time message; 27 leap seconds; no leap second pending; 1 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:45:12.021600 UTC (epoch number 1514363341)
+  Secondary X: time message; 27 leap seconds; no leap second pending; 4 errors corrected, 2 erasures
+
+Sunday 27 December 2026, 07:45:14.896800 UTC (epoch number 1514363343)
+  Master: time message; 27 leap seconds; no leap second pending; 4 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:45:16.334400 UTC (epoch number 1514363344)
+  Secondary X: time message; 27 leap seconds; no leap second pending; 0 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:45:17.772000 UTC (epoch number 1514363345)
+  Master: time message; 27 leap seconds; no leap second pending; 4 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 3 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:45:19.209600 UTC (epoch number 1514363346)
+  Master: time message; 27 leap seconds; no leap second pending; 3 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 2 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:45:20.647200 UTC (epoch number 1514363347)
+  Master: time message; 27 leap seconds; no leap second pending; 4 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 1 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:45:22.084800 UTC (epoch number 1514363348)
+  Master: time message; 27 leap seconds; no leap second pending; 3 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 4 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:45:23.522400 UTC (epoch number 1514363349)
+  Master: time message; 27 leap seconds; no leap second pending; 2 errors corrected, 6 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 2 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:45:24.960000 UTC (epoch number 1514363350)
+  Secondary X: time message; 27 leap seconds; no leap second pending; 3 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:45:26.397600 UTC (epoch number 1514363351)
+  Secondary X: time message; 27 leap seconds; no leap second pending; 1 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:45:27.835200 UTC (epoch number 1514363352)
+  Secondary X: time message; 27 leap seconds; no leap second pending; 1 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:45:30.710400 UTC (epoch number 1514363354)
+  Master: time message; 27 leap seconds; no leap second pending; 5 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 3 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:45:32.148000 UTC (epoch number 1514363355)
+  Master: time message; 27 leap seconds; no leap second pending; 3 errors corrected, 4 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 3 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:45:33.585600 UTC (epoch number 1514363356)
+  Secondary X: time message; 27 leap seconds; no leap second pending; 4 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:45:35.023200 UTC (epoch number 1514363357)
+  Master: time message; 27 leap seconds; no leap second pending; 3 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 2 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:45:36.460800 UTC (epoch number 1514363358)
+  Master: time message; 27 leap seconds; no leap second pending; 3 errors corrected, 4 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 3 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:45:37.898400 UTC (epoch number 1514363359)
+  Secondary X: time message; 27 leap seconds; no leap second pending; 3 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:45:39.336000 UTC (epoch number 1514363360)
+  Secondary X: time message; 27 leap seconds; no leap second pending; 2 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:45:53.712000 UTC (epoch number 1514363370)
+  Secondary X: time message; 27 leap seconds; no leap second pending; 0 errors corrected, 11 erasures
+
+Sunday 27 December 2026, 07:45:55.149600 UTC (epoch number 1514363371)
+  Secondary X: time message; 27 leap seconds; no leap second pending; 1 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:45:56.587200 UTC (epoch number 1514363372)
+  Master: time message; 27 leap seconds; no leap second pending; 5 errors corrected, 0 erasures
+  Secondary X: time message; 27 leap seconds; no leap second pending; 3 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:45:58.024800 UTC (epoch number 1514363373)
+  Master: time message; 27 leap seconds; no leap second pending; 2 errors corrected, 6 erasures
+
+Sunday 27 December 2026, 07:45:59.462400 UTC (epoch number 1514363374)
+  Master: time message; 27 leap seconds; no leap second pending; 5 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:46:00.900000 UTC (epoch number 1514363375)
+  Secondary X: time message; 27 leap seconds; no leap second pending; 4 errors corrected, 0 erasures
+
+Sunday 27 December 2026, 07:46:23.901600 UTC (epoch number 1514363391)
+  Secondary X: time message; 27 leap seconds; no leap second pending; 5 errors corrected, 0 erasures
