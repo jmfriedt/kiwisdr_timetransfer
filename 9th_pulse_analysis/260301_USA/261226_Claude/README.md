@@ -110,3 +110,17 @@ Block m	|Delay offset	|Phase modulo 45°|
 With only 3 to 4° of phase noise, phase alone tells you whether m is even or odd. The envelope then only has to separate delays about 101 µs apart, a margin of roughly ±50 µs.
 
 My script doesn’t exploit this: it chooses m from the envelope alone, then k from the phase. Deciding both jointly, by correlating against all 32 complex templates, would be more robust for weak signals.
+
+## Position solutions
+
+The three stations come out at George, Washington (Master), Fallon, Nevada (X) and Havre, 
+Montana (Y). I solved for the positions without assuming any sites, then compared the 
+results with published coordinates.
+
+Station	|Solved position|Matching site|	Difference|Timing sensitivity (95%, for 20 µs error)|
+--------|---------------|-------------|-----------|-----------------------------------------|
+Master  |47.274, −119.563|George, WA|27 km|28 km  |
+X       |39.452, −118.623|Fallon, NV|21 km|14 km  |
+Y       |48.972, −109.281|Havre, MT|57 km|235 km  |
+
+with the latter constrained by poor geometry and receiver distribution.
